@@ -24,52 +24,8 @@ I used to work as a **Chemical & Materials Process Engineer**. Now I'm bringing 
 
 <br clear="right" />
 
-### 🛠️ Toolbox
+🛠️ Toolbox
+<table> <tr> <th>DevOps &amp; Cloud</th> <th>Backend &amp; Databases</th> <th>Frontend</th> </tr> <tr> <td align="center"><img src="https://skillicons.dev/icons?i=linux,git,docker,aws" width="152" alt="Linux, Git, Docker, AWS" title="Linux, Git, Docker, AWS" /></td> <td align="center"><img src="https://skillicons.dev/icons?i=py,flask,nodejs,mongodb,postgres" width="191" alt="Python, Flask, Node.js, MongoDB, PostgreSQL" title="Python, Flask, Node.js, MongoDB, PostgreSQL" /></td> <td align="center"><img src="https://skillicons.dev/icons?i=js,react,redux" width="113" alt="JavaScript, React, Redux" title="JavaScript, React, Redux" /></td> </tr> </table> <!-- ### 🚀 Featured projects Fill in 2–3 real projects, then remove these comment markers. - **[Project name](https://github.com/abedDX/repo)**: what it does, which tools you used, what you learned. -->
 
-**DevOps & Cloud**
-
-<p>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="40" height="40" alt="Linux" title="Linux" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="40" height="40" alt="Git" title="Git" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="40" height="40" alt="Docker" title="Docker" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg" width="40" height="40" alt="AWS" title="AWS" />
-</p>
-
-**Backend & Databases**
-
-<p>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="40" height="40" alt="Python" title="Python" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored.svg" width="40" height="40" alt="Flask" title="Flask" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="40" height="40" alt="Node.js" title="Node.js" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="40" height="40" alt="MongoDB" title="MongoDB" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="40" height="40" alt="React" title="React" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="40" height="40" alt="Redux" title="Redux" />
-</p>
-
-<!--
-### 🚀 Featured projects
-Fill in 2–3 real projects, then remove these comment markers.
-
-- **[Project name](https://github.com/abedDX/repo)**: what it does, which tools you used, what you learned.
--->
-
-### 📊 GitHub stats
-
-<b>My GitHub Stats</b>
-
-<p align="left">
-<a href="https://github.com/abedDX" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abedDX&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=0f172a&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
-<a href="http://www.github.com/abedDX" align="left"><img src="https://github-readme-stats.vercel.app/api?username=abedDX&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=0f172a&hide_border=true&show_icons=true" alt="abedDX's GitHub stats" /></a>
-</p>
-
-<a href="https://www.github.com/abedDX" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/abedDX?logo=github&style=for-the-badge&color=0891b2&labelColor=0f172a" /></a>
 
 <p align="center"><b>💬 Want to talk DevOps, 3D printing or Raspberry Pi? Get in touch!</b></p>
