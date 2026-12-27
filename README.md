@@ -62,11 +62,14 @@ Fill in 2–3 real projects, then remove these comment markers.
 
 ### 📊 GitHub stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abedDX&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=0f172a&hide_border=true" alt="abedDX's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abedDX&layout=compact&langs_count=10&title_color=0891b2&text_color=ffffff&bg_color=0f172a&hide_border=true&custom_title=Top%20Languages" alt="Top languages" />
+<b>My GitHub Stats</b>
+
+<p align="left">
+<a href="https://github.com/abedDX" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abedDX&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=0f172a&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<a href="http://www.github.com/abedDX" align="left"><img src="https://github-readme-stats.vercel.app/api?username=abedDX&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=0f172a&hide_border=true&show_icons=true" alt="abedDX's GitHub stats" /></a>
 </p>
 
----
+<a href="https://www.github.com/abedDX" target="_blank" rel="noreferrer"><img
+src="https://img.shields.io/github/followers/abedDX?logo=github&style=for-the-badge&color=0891b2&labelColor=0f172a" /></a>
 
 <p align="center"><b>💬 Want to talk DevOps, 3D printing or Raspberry Pi? Get in touch!</b></p>
